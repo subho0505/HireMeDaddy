@@ -3,3 +3,10 @@ uvicorn
 requests
 openai
 python-dotenv
+docx2txt
+fitz
+frontend
+pymupdf
+langchain 
+pypdf
+langchain-community

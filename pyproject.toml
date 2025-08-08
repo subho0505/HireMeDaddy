@@ -5,8 +5,15 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "docx2txt>=0.9",
     "fastapi>=0.116.1",
+    "fitz>=0.0.1.dev2",
+    "frontend>=0.0.3",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.27",
     "openai>=1.98.0",
+    "pymupdf>=1.26.3",
+    "pypdf>=5.9.0",
     "python-dotenv>=1.1.1",
     "requests>=2.32.4",
     "uvicorn>=0.35.0",

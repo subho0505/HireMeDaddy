@@ -6,7 +6,7 @@ from bin.getproject import ProjectMatcher
 app = FastAPI()
 
 
-@app.post("/job/")
+@app.post("/getProjects")
 def process_job(job_description: str = Body(..., embed=True), username: str = Body(..., embed=True)):
     matcher = ProjectMatcher(job_description, username)
     top_projects = matcher.get_top_projects()
